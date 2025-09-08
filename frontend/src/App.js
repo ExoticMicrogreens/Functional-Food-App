@@ -576,7 +576,7 @@ function MicrogreensLibrary() {
                   </SelectContent>
                 </Select>
                 
-                {(searchTerm || selectedNutrient || selectedUseCase) && (
+                {(searchTerm || (selectedNutrient && selectedNutrient !== 'all') || (selectedUseCase && selectedUseCase !== 'all')) && (
                   <Button variant="outline" onClick={clearFilters} className="border-green-200 text-green-700 hover:bg-green-50">
                     <Filter className="h-4 w-4 mr-2" />
                     Clear Filters
