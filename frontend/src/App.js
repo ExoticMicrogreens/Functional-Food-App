@@ -567,7 +567,7 @@ function MicrogreensLibrary() {
                     <SelectValue placeholder="Filter by use case" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All use cases</SelectItem>
+                    <SelectItem value="all">All use cases</SelectItem>
                     <SelectItem value="smoothies">Smoothies</SelectItem>
                     <SelectItem value="salads">Salads</SelectItem>
                     <SelectItem value="cooking">Cooking</SelectItem>
