@@ -516,8 +516,8 @@ function MicrogreensLibrary() {
 
   const clearFilters = () => {
     setSearchTerm('');
-    setSelectedNutrient('');
-    setSelectedUseCase('');
+    setSelectedNutrient('all');
+    setSelectedUseCase('all');
   };
 
   return (
