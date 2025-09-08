@@ -497,8 +497,8 @@ function MicrogreensLibrary() {
     try {
       const params = new URLSearchParams();
       if (searchTerm) params.append('search', searchTerm);
-      if (selectedNutrient) params.append('nutrient', selectedNutrient);
-      if (selectedUseCase) params.append('use_case', selectedUseCase);
+      if (selectedNutrient && selectedNutrient !== 'all') params.append('nutrient', selectedNutrient);
+      if (selectedUseCase && selectedUseCase !== 'all') params.append('use_case', selectedUseCase);
 
       const response = await axios.get(`${API}/microgreens?${params.toString()}`);
       setMicrogreens(response.data);
