@@ -552,7 +552,7 @@ function MicrogreensLibrary() {
                     <SelectValue placeholder="Filter by nutrient" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All nutrients</SelectItem>
+                    <SelectItem value="all">All nutrients</SelectItem>
                     <SelectItem value="Vitamin C">Vitamin C</SelectItem>
                     <SelectItem value="Iron">Iron</SelectItem>
                     <SelectItem value="Sulforaphane">Sulforaphane</SelectItem>
