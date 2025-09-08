@@ -484,8 +484,8 @@ function MicrogreensLibrary() {
   const [microgreens, setMicrogreens] = useState([]);
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState('');
-  const [selectedNutrient, setSelectedNutrient] = useState('');
-  const [selectedUseCase, setSelectedUseCase] = useState('');
+  const [selectedNutrient, setSelectedNutrient] = useState('all');
+  const [selectedUseCase, setSelectedUseCase] = useState('all');
   const [selectedMicrogreen, setSelectedMicrogreen] = useState(null);
   const [detailOpen, setDetailOpen] = useState(false);
 
